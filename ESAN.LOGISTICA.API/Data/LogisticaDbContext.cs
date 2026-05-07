@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using Microsoft.EntityFrameworkCore;
+using ESAN.LOGISTICA.API.Models;
 
 namespace ESAN.LOGISTICA.API.Data;
 
@@ -35,4 +36,6 @@ public partial class LogisticaDbContext : DbContext
     }
 
     partial void OnModelCreatingPartial(ModelBuilder modelBuilder);
+
+public DbSet<ESAN.LOGISTICA.API.Models.Category> Category { get; set; } = default!;
 }
